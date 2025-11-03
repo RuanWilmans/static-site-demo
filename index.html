@@ -1,0 +1,56 @@
+<!--
+Simple Static Page for Task 15-004
+Author: Ruan Wilmans
+Note: Plain HTML + CSS only. Short, clean, and easy to read.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Static Site — Ruan Wilmans</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>Welcome 👋</h1>
+    <p class="lead">This is a small static website I’m deploying with GitHub Pages.</p>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>About this page</h2>
+      <p>
+        It’s a single HTML file styled with one CSS file. No frameworks or back-end —
+        just the basics so the focus is on clean structure and deployment steps.
+      </p>
+    </section>
+
+    <section>
+      <h2>What’s here</h2>
+      <ul>
+        <li>Short intro</li>
+        <li>A few links</li>
+        <li>Neat, simple layout</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <p>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="#" title="Add your own link">My Portfolio (add later)</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> Ruan Wilmans</p>
+  </footer>
+
+  <script>
+    // Keep the year up to date
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
